@@ -115,3 +115,8 @@ The animation runs directly from the bundled recording and saved region definiti
 ## Citation
 
 Please cite the [AMPP paper](https://doi.org/10.5006/C2026-00421) when using this work. A BibTeX entry is available in [CITATION.bib](CITATION.bib).
+
+
+## Acknowledgments
+
+We gratefully acknowledge NVIDIA Corporation for providing NVIDIA Jetson Orin Nano hardware through the NVIDIA Academic Grant Program to support the development and experimental validation of this project.
